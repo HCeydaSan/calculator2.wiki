@@ -1,0 +1,10 @@
+**Welcome to the calculator2 wiki!**
+
+
+An electronic calculator is typically a portable [electronic](https://en.wikipedia.org/wiki/Electronics) device used to perform [calculations](https://en.wikipedia.org/wiki/Calculation), ranging from basic [arithmetic](https://en.wikipedia.org/wiki/Arithmetic) to complex [mathematics](https://en.wikipedia.org/wiki/Mathematics).
+
+The first [solid-state electronic](https://en.wikipedia.org/wiki/Solid-state_electronics) calculator was created in the early 1960s. Pocket-sized devices became available in the 1970s, especially after the [Intel 4004](https://en.wikipedia.org/wiki/Intel_4004), the first [microprocessor](https://en.wikipedia.org/wiki/Microprocessor), was developed by [Intel](https://en.wikipedia.org/wiki/Intel) for the Japanese calculator company [Busicom](https://en.wikipedia.org/wiki/Busicom).
+
+Modern electronic calculators vary from cheap, give-away, [credit-card-sized](https://en.wikipedia.org/wiki/ISO/IEC_7810) models to sturdy desktop models with built-in printers. They became popular in the mid-1970s as the incorporation of [integrated circuits](https://en.wikipedia.org/wiki/Integrated_circuit) reduced their size and cost. By the end of that decade, prices had dropped to the point where a basic calculator was affordable to most and they became common in schools.
+
+Computer [operating systems](https://en.wikipedia.org/wiki/Operating_system) as far back as early Unix have included interactive calculator [programs](https://en.wikipedia.org/wiki/Computer_program) such as [dc](https://en.wikipedia.org/wiki/Dc_(computer_program)) and [hoc](https://en.wikipedia.org/wiki/Hoc_(programming_language)), and interactive [BASIC](https://en.wikipedia.org/wiki/BASIC) could be used to do calculations on most 1970s and 1980s home computers. Calculator functions are included in most [smartphones](https://en.wikipedia.org/wiki/Smartphone), [tablets](https://en.wikipedia.org/wiki/Tablet_computer) and [personal digital assistant](https://en.wikipedia.org/wiki/Personal_digital_assistant) (PDA) type devices.
